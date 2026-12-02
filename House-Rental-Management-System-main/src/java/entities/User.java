@@ -5,7 +5,6 @@
  */
 package entities;
 
-import HelperClasses.EntityHelper;
 import java.util.ArrayList;
 import java.util.List;
 import javax.persistence.CascadeType;
@@ -37,7 +36,9 @@ public class User {
     String phone;
     @Column(name="User_mobile",length=12)
     String mobile;
-    @Column(name="User_password",length=20)
+    // Hashed passwords (PBKDF2) need much more room than the previous
+    // Base64 value; 20 characters truncated/errored even for Base64.
+    @Column(name="User_password",length=255)
     String password;
     @Column(name="User_district",length=40)
     String district;

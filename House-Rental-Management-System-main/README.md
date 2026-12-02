@@ -6,6 +6,28 @@ need property to rent or buy . People who require property for rent can directly
 book their property for rent.</br></br>
 <b>Technologys : Java , Jsp , Servlet , Hibernate , MySQL , HTML , CSS , Bootstrap , jQuery</b>
 
+## Configuration (environment variables / JVM system properties)
+
+Secrets are no longer hard-coded in the source code. Set these before deploying:
+
+| Variable             | Purpose                                      |
+|----------------------|----------------------------------------------|
+| `mail.smtp.user`     | SMTP account user (OTP / tenant emails)      |
+| `mail.smtp.password` | SMTP account password / app password         |
+| `mail.smtp.host`     | SMTP host (default `smtp.gmail.com`)         |
+| `mail.smtp.port`     | SMTP port (default `465`)                    |
+| `mail.smtp.debug`    | `true` to enable mail debug output (default `false`) |
+| `razorpay.key`       | Razorpay API key (test/live)                 |
+| `razorpay.secret`    | Razorpay API secret                          |
+
+Upload folders (`web/files/images/UserImg`, `HouseImg`, `AgentImg`) are resolved
+from the deployed web application and created automatically — no hard-coded
+paths are used any more.
+
+Passwords are hashed with PBKDF2-HMAC-SHA256 (salted). Legacy Base64-encoded
+passwords are still verified for existing accounts and are re-hashed the next
+time the account password is changed.
+
 ScreenShots : 
 
 <h6 style="color:'red'">*** Home page ****</h6>

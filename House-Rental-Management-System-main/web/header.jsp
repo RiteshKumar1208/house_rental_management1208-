@@ -147,7 +147,7 @@
             <nav class=" navbar main-nav navbar-expand-sm navbar-light sticky-top p-1 headerBackground">
                 <div class="container">
                     <div class="m-0 p-0 navbar-brand d-none d-sm-block"><img src="files/images/webImg/logo2.png" alt="logo" style="max-height: 90px; max-width: 90px; width:auto;"></div>
-                    <div class=" navbar-brand d-sm-none m-0 p-0"><img src=" files/images/webImg/mlogo.png" alt="logo" style="max-height: 80px; max-width: 95px; width:auto;"></div>
+                    <div class=" navbar-brand d-sm-none m-0 p-0"><img src="files/images/webImg/logo2.png" alt="logo" style="max-height: 80px; max-width: 95px; width:auto;"></div>
              <ul class="d-sm-none d-flex h-menu ml-auto">
                 <li class="m" ><a class="m text-light" >Register</a></li>
                 <li class="m"><a class="m text-light">Login</a></li>

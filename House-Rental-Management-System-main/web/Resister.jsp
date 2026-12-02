@@ -41,7 +41,7 @@
                     </div>
                     <div class="row mt-3">
                         <div class="col-6">
-                            <input name="r-pass1" required type="password" pattern="[0-9a-zA-z#@$%^&*]{5,}" class="register_password1 my-input form-control" placeholder="Password">
+                            <input name="r-pass1" required type="password" pattern="[0-9a-zA-Z#@$%^&*]{5,}" class="register_password1 my-input form-control" placeholder="Password">
                         </div>
                         <div class="col-6">
                             <div class="input-group">
